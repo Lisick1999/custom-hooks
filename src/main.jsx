@@ -4,6 +4,7 @@ import './index.css'
 import { PostsList } from './components/PostsList.jsx'
 import { Demo } from './components/Demo.jsx'
 import { HoverEffect } from './components/HoverEffect.jsx'
+import { ViewportInfo } from './components/ViewportInfo.jsx'
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
@@ -13,5 +14,7 @@ createRoot(document.getElementById('root')).render(
     <Demo />
     <p># Задание 3</p>
     <HoverEffect />
+    <p># Задание 4</p>
+    <ViewportInfo />
   </StrictMode>,
 )
